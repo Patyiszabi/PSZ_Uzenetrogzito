@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\Patyiszabi\uzenetrogzito - PSZ\bin\Debug\uzenetrogzito - PSZ.exe.config
+C:\Users\User\source\repos\Patyiszabi\uzenetrogzito - PSZ\bin\Debug\uzenetrogzito - PSZ.exe
+C:\Users\User\source\repos\Patyiszabi\uzenetrogzito - PSZ\bin\Debug\uzenetrogzito - PSZ.pdb
+C:\Users\User\source\repos\Patyiszabi\uzenetrogzito - PSZ\obj\Debug\uzenetrogzito - PSZ.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Patyiszabi\uzenetrogzito - PSZ\obj\Debug\uzenetrogzito - PSZ.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Patyiszabi\uzenetrogzito - PSZ\obj\Debug\uzenetrogzito - PSZ.exe
+C:\Users\User\source\repos\Patyiszabi\uzenetrogzito - PSZ\obj\Debug\uzenetrogzito - PSZ.pdb
